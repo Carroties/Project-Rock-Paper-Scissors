@@ -36,17 +36,17 @@ promptButton.addEventListener("click", () => {
     const computerChoice = getComputerChoice();
     
     if (choice == "Invalid") {
-        output.innerText = "Try again!";
+        output.innerText = "Your choice was INVALID, Try again!";
     } else if (choice == computerChoice) {
-        output.innerText = "It was a draw!"
+        output.innerHTML = `Player: ${choice} \nComputer: ${computerChoice} \nIt was a draw!`;
     } else if (
         (choice == "rock" && computerChoice == "scissors") ||
         (choice == "paper" && computerChoice == "rock") ||
         (choice == "scissors" && computerChoice == "paper")
     ) {
-        output.innerText = "You won!";
+        output.innerHTML = `Player: ${choice} \nComputer: ${computerChoice} \nYou won!`;
     } else {
-        output.innerText = "You lost!"
+        output.innerText = `Player: ${choice} \nComputer: ${computerChoice} \nYou lost`;
     }
 
     console.log(choice);
